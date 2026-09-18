@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <style>
+    /* Bright lime green on dark chrome (dark mode tabs) */
+    text { fill: #b5e48c; }
+    /* Deeper green on light chrome so it stays visible */
+    @media (prefers-color-scheme: light) {
+      text { fill: #3a7d44; }
+    }
+  </style>
+  <text
+    x="16" y="23"
+    text-anchor="middle"
+    font-family="'Sora', 'Inter', system-ui, sans-serif"
+    font-size="18"
+    font-weight="900"
+    letter-spacing="-1"
+  >SD</text>
+</svg>

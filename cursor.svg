@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="30" height="34" viewBox="0 0 30 34">
+  <!-- drop shadow for depth -->
+  <path transform="translate(1.8,2)"
+    d="M3.2,1.5 C3.3,2.8 3.5,10 3.4,20.5 L7.5,16.8 L12.8,26.8 L14.6,25.8 L9.2,15.8 L16.2,15.2 Z"
+    fill="rgba(0,0,0,0.22)" fill-rule="evenodd"/>
+  <!-- dark outline layer (gives hand-drawn thickness variance) -->
+  <path
+    d="M3.2,1.5 C3.3,2.8 3.5,10 3.4,20.5 L7.5,16.8 L12.8,26.8 L14.6,25.8 L9.2,15.8 L16.2,15.2 Z"
+    fill="#1c1c1c" fill-rule="evenodd"
+    stroke="#1c1c1c" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/>
+  <!-- white body — slightly inset to show the dark stroke around it -->
+  <path
+    d="M4.6,3.8 C4.7,5 4.9,11.5 4.8,19.8 L8.2,16.5 L13,25.4 L14,24.8 L9.2,15.5 L15.2,15.0 Z"
+    fill="white" fill-rule="evenodd"/>
+  <!-- subtle inner sketch line to add hand-drawn texture -->
+  <path
+    d="M5.8,6 C5.9,7 6.0,12 5.9,18.5"
+    fill="none" stroke="rgba(0,0,0,0.12)" stroke-width="0.8" stroke-linecap="round"/>
+</svg>
